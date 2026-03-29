@@ -1,0 +1,17 @@
+development:
+  adapter: postgresql
+  encoding: unicode
+  database: qtaltche_app_development
+  pool: 5
+  username: postgres
+  password: ABCabc1192907@
+  host: localhost
+
+test:
+  adapter: postgresql
+  encoding: unicode
+  database: qtaltche_app_test
+  pool: 5
+  username: postgres
+  password: ABCabc1192907@
+  host: localhost
